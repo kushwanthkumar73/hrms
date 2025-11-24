@@ -1,0 +1,6 @@
+/* src/index.css */
+html, body, #root {
+  height: 100%;
+}
+a { text-decoration: none; color: inherit; }
+.MuiListItemButton-root:hover { transform: translateX(2px); transition: transform 150ms ease; }
